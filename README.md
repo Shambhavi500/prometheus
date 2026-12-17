@@ -653,7 +653,7 @@ The **ontology is a first-class package** because it governs everything downstre
 ### Install & run
 
 ```bash
-git clone <your-repo-url> prometheus
+git clone https://github.com/Shambhavi500/prometheus.git prometheus
 cd prometheus
 npm install
 npm run dev
